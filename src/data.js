@@ -85,8 +85,21 @@
     return d;
   }
   async function loadArchive() {
-    // The public repository always reads the deployed seed over HTTP. It neither reads nor
-    // writes a browser archive, so a visitor's old localStorage draft cannot mask a release.
+    if (location.protocol === 'file:') {
+      // Full mode reads its generated full file-data.js here. The public repository has its
+      // own separately generated, public-only file-data.js so double-click preview stays
+      // read-only and can never contain a private entry.
+      await new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        script.onload = resolve;
+        script.onerror = () => reject(new Error('data/file-data.js'));
+        script.src = 'data/file-data.js';
+        document.head.append(script);
+      });
+      return validate(window.OffsetArchive.fileData);
+    }
+    // HTTP mode reads archive.json. The public build never reads or writes a browser
+    // archive, so a visitor's old localStorage draft cannot mask a release.
     const res = await fetch('data/archive.json');
     if (!res.ok) throw Error('HTTP '+res.status);
     return validate(await res.json());

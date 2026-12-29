@@ -1,0 +1,898 @@
+// Generated from the public-only archive by tools/pages/publish.py
+window.OffsetArchive.fileData = {
+  "version": 1,
+  "site": {
+    "name": "OFFSET ARCHIVE",
+    "intro": {
+      "zh": "—— 在引用他人时，我们引用自己。",
+      "en": "—— In quoting others, we cite ourselves."
+    },
+    "about": {
+      "zh": "上传正在进行中的作品、重见天日的旧物、以及其他乱七八糟。",
+      "en": "Upload works in progress, Rediscovered relics, And other random shit."
+    },
+    "featured": "surfmap"
+  },
+  "works": [
+    {
+      "id": "product-1",
+      "date": "2021-03-15",
+      "image": "assets/media/img-my3yerlu-kr2l.webp",
+      "title": {
+        "zh": "product1",
+        "en": "product1"
+      },
+      "category": {
+        "zh": "音乐",
+        "en": "Music"
+      },
+      "summary": {
+        "zh": "由MIDI PLUS x3mini制作，软件为cubase 10.5",
+        "en": "Produced with MIDI PLUS x3mini; software: Cubase 10.5"
+      },
+      "body": {
+        "zh": "20210315初版，之后会放出下载地址。\n源工程文件已丢失。",
+        "en": "First published on March 15, 2021; a download link will be provided later.\nThe source project files have been lost."
+      }
+    },
+    {
+      "id": "surfmap",
+      "date": "2020-12-19",
+      "image": "assets/media/img-my3ymf0g-l0oc.webp",
+      "title": {
+        "zh": "CS:GO Surf地图发布",
+        "en": "CS:GO Surf Map Released"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "Games"
+      },
+      "summary": {
+        "zh": "surf_return Stages:4 Tier:4 Made By Loakyong(阁下) Tester Cialle(妄为)",
+        "en": "surf_return Stages:4 Tier:4 Made By Loakyong(阁下) Tester Cialle(妄为)"
+      },
+      "body": {
+        "zh": "使用Hammer+sourceSDK\n视频链接：https://www.bilibili.com/video/BV1254y147H4/\nbug修复及技术支持：https://space.bilibili.com/2988883\n材质问题可参考：https://aixxe.net/2016/09/momentum-css-assets\n![hammer](assets/media/img-my3z16dk-v824.webp \"60%\")\n![一生悬命排查bug中](assets/media/img-my3z1xvj-3zv7.webp \"40%\")",
+        "en": "use Hammer+sourceSDK\nvideo:https://www.bilibili.com/video/BV1254y147H4/\nBug Fixes and Technical Support:https://space.bilibili.com/2988883\ntexture issue:https://aixxe.net/2016/09/momentum-css-assets\n![hammer](assets/media/img-my3z1deu-lr63.webp \"60%\")\n![一生悬命排查bug中](assets/media/img-my3z2147-u52a.webp \"40%\")"
+      }
+    },
+    {
+      "id": "charts",
+      "date": "2016-08-28",
+      "image": "assets/media/img-my40z1c2-98lb.webp",
+      "title": {
+        "zh": "节奏大师4k自制谱发布",
+        "en": "Rhythm Master 4K Custom Charts Released"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "Games"
+      },
+      "summary": {
+        "zh": "粗制滥造的谱",
+        "en": "A Sloppily Written Score"
+      },
+      "body": {
+        "zh": "制作方法：\n1. BpmAnalyzer测bpm\n2. 使用imd visual maker目视做图",
+        "en": "Instructions:\n1. Use BpmAnalyzer to measure the BPM.\n2. Use IMD Visual Maker to create the chart visually."
+      }
+    },
+    {
+      "id": "misc",
+      "date": "2026-10-10",
+      "image": "assets/media/img-my419606-2ywf.webp",
+      "title": {
+        "zh": "手电维修",
+        "en": "Flashlight Repair"
+      },
+      "category": {
+        "zh": "维修",
+        "en": "Repair"
+      },
+      "summary": {
+        "zh": "DeepSeek网页版指导手电维修",
+        "en": "DeepSeek Web Version Guide to Flashlight Repair"
+      },
+      "body": {
+        "zh": "背景：\n手电在用了十多年的情况下坏了，手电本身功能：可按压按钮开启白光灯/紫光灯及亮度调节/闪烁。\n异常具体表现为接上电源手电白光灯紫光灯同时常亮，按钮无法控制电筒（电池的电流绕过了芯片的开关控制，直通到LED灯珠）。\n\n修复过程：\n1. 将问题电路板以图片形式丢给DS分析，排查出可能是主回路开关元件发生物理击穿或短路。其中两线是接通电源，三线是控制电路。\n![故障电路板](assets/media/img-my41nqot-e4nb.webp \"60%\")\n2. 万用表测量芯片内部MOS管被击穿短路\n3. DS给出几个维修方案：一是换板（但是商家此型号电路板无库存），二是拆芯片（芯片似乎是定制，不好买），最终使用方案三飞线接机械开关。\n4. 在淘宝上选型开关后，先丢给DS确认一下。DS建议使用钮子开关，单刀双掷，型号MTS-102，电气性能和耐用性用在手电上都达标。\n5. 开关买到后，我向DS询问两线是否可以不接开关，直接接三线控制电路。DS回答只需要控制电路就行，不然充电还得把总电源两线开关按下去，开关还有不确定的烧毁等危险因素。\n![杜邦线直连测试](assets/media/img-my425rx0-wmdl.webp \"60%\")\n6. 我画图示意ds三线开关接线方法：最终接线原理图如下图\n![接线原理图](assets/media/img-my427t7j-1wzk.webp \"60%\")\n7. 原理图连线接回开关，测试正常工作。\n![完整接线图](assets/media/img-my429hr6-2o7b.webp \"60%\")\n8. 功能测试正常。最后摆杆开关利用热熔胶和绝缘胶带贴在了手电外壳位置，但后盖无法盖上，失去了防水功能。\n![20261010 193442975](assets/videos/vid-e903404c2dc2a395.mp4 \"60%\")\n",
+        "en": "Background:\nThe flashlight malfunctioned after more than ten years of use. Its functions include: pressing the button to turn on the white light or purple light, adjust brightness, and activate the flashing mode.\nThe specific issue is that when connected to a power source, both the white and purple lights remain constantly on, and the button no longer controls the flashlight (the battery current bypasses the chip’s switch control and flows directly to the LED).\n\nRepair Process:\n1. I sent a photo of the faulty circuit board to DS for analysis. They determined that the main circuit’s switching component might have physically broken down or short-circuited. Two of the wires are connected to the power supply, and the third is part of the control circuit.\n![故障电路板](assets/media/img-my42cvwf-syxd.webp \"60%\")\n2. A multimeter test revealed that the MOSFET inside the chip had broken down and shorted out.\n3. DS offered several repair options: first, replacing the circuit board (but the seller didn’t have this model in stock); second, removing the chip (which appeared to be custom-made and difficult to source); and finally, Option 3—bypassing the chip with a jumper wire and connecting it to a mechanical switch.\n4. After selecting a switch on Taobao, I sent the details to DS for confirmation. DS recommended using a toggle switch—single-pole, double-throw, model MTS-102—whose electrical performance and durability meet the standards for use in flashlights.\n5. After purchasing the switch, I asked DS if the two wires could be connected directly to the three-wire control circuit without going through the switch. DS replied that connecting only to the control circuit was sufficient; otherwise, charging would require pressing the two-wire main power switch, which carries risks such as the switch potentially burning out.\n![杜邦线直连测试](assets/media/img-my42eacx-f3qg.webp \"60%\")\n6. I’ve drawn a diagram illustrating how to wire a DS three-way switch: The final wiring diagram is shown below.\n![接线原理图](assets/media/img-my42ez2f-3q0y.webp \"60%\")\n7. Reconnect the switch in the schematic, and verify that it operates normally.\n![完整接线图](assets/media/img-my42fhu1-4ccf.webp \"60%\")\n8. Functional testing is OK. Finally, the toggle switch was attached to the flashlight casing using hot glue and electrical tape, but the back cover wouldn't close, so it lost its waterproofing.\n![20261010 193442975](assets/videos/vid-e903404c2dc2a395.mp4 \"60%\")\n"
+      }
+    },
+    {
+      "id": "reading-workflow",
+      "date": "2026-12-23",
+      "image": "assets/media/img-my73gxe0-dako.jpg",
+      "title": {
+        "zh": "workbuddy + ds 整理个人阅读工作流（wip）",
+        "en": "Workbuddy + DS: Organizing My Personal Reading Workflow (WIP)"
+      },
+      "category": {
+        "zh": "工具",
+        "en": "Tools"
+      },
+      "summary": {
+        "zh": "为什么会做这个：突然意识到，AI时代的阅读方式早已发生了变化。我们应从古法阅读过渡到AI辅助阅读，理由很简单，AI的注意力和阅读分析、信息检索能力等早已超过普通人类，因此将文章直接丢给Agent让其阅读并总结、归纳、拓展等，进而沉淀扩展自己的知识边界，这是一个可以实现的东西。",
+        "en": "Why I’m Doing This: I suddenly realized that the way we read in the AI era has already changed. We should transition from traditional reading methods to AI-assisted reading. The reason is simple: AI’s attention span, reading analysis, and information retrieval capabilities have long surpassed those of ordinary humans. Therefore, feeding articles directly to an agent so it can read, summarize, synthesize, and expand upon them—thereby deepening and broadening our own knowledge—is something that can be achieved."
+      },
+      "body": {
+        "zh": "本工具为个人使用习惯定制，相关思路供参考：\n如何使用：\n1.可供阅读的资料入库（放入阅读文件夹）\n2.处理文档并建立档案（L0-L3级别处理）\n3.确认归类\n4.与大模型讨论/评论（可选）\n5.跨篇分析/沉淀（详细阅读，可选）\n6.收尾退出（明确的退出阅读指令）\n\n遇到的一些问题：\n1.大部分文章可直接贴网址阅读，小部分无法下载，丢pdf给agent也可处理。\n\n相关详细思维导图如下：\n![阅读思维导图](assets/media/img-my74a44d-btml.webp \"60%\")\n",
+        "en": "This tool is customized to individual usage habits; the following ideas are provided for reference:\nHow to Use:\n1. Import materials for reading (place them in the “Reading” folder)\n2. Process documents and create files (L0–L3 processing levels)\n3. Confirm categorization\n4. Discuss/comment with the large model (optional)\n5. Cross-article analysis/synthesis (detailed reading, optional)\n6. Wrap up and exit (use a clear command to stop reading)\n\nSome issues encountered:\n1. Most articles can be read directly by pasting the URL; a small number cannot be downloaded, but you can provide the PDF to the agent for processing.\n\nThe detailed mind map is as follows:\n![阅读思维导图](assets/media/img-my74a8m5-ksoe.webp \"60%\")\n"
+      }
+    }
+  ],
+  "logs": [
+    {
+      "date": "2021-06-30",
+      "title": {
+        "zh": "关于loakyong.com",
+        "en": "About loakyong.com"
+      },
+      "body": {
+        "zh": "loakyong.com首次上线，随即一年后下线。",
+        "en": "loakyong.com went live for the first time and was taken offline just one year later."
+      }
+    },
+    {
+      "date": "2020-12-19",
+      "title": {
+        "zh": "CS:GO surf地图发布",
+        "en": "CS:GO Surf Map Released"
+      },
+      "body": {
+        "zh": "surf_return Stages:4 Tier:4 Made By Loakyong(阁下) Tester Cialle(妄为)\n![surf_return](assets/media/img-mxk98ei9-hewo.webp \"60%\")\n视频链接：https://www.bilibili.com/video/BV1254y147H4/",
+        "en": "surf_return Stages:4 Tier:4 Made By Loakyong(阁下) Tester Cialle(妄为)\n![surf_return](assets/media/img-mxk99cq5-de0e.webp \"60%\")\nVideo: https://www.bilibili.com/video/BV1254y147H4/"
+      },
+      "detail": true
+    },
+    {
+      "date": "2021-12-10",
+      "title": {
+        "zh": "第一次来宅漫游",
+        "en": "My First Time at OTAKU PLAY STATION"
+      },
+      "body": {
+        "zh": "![IIDX](assets/media/img-mxkb85t4-1a7p.webp \"60%\")\n![jubeat](assets/media/img-mxkb8bfa-y52b.webp \"60%\")\n![vip](assets/media/img-mxkb8g45-v2gg.webp \"60%\")\n拍摄于宅漫游3.0\n其实是第二次来宅漫游",
+        "en": "![IIDX](assets/media/img-mxkbae3w-5s1e.webp \"60%\")\n![jubeat](assets/media/img-mxkballs-n2cc.webp \"60%\")\n![vip](assets/media/img-mxkbapyh-fzvu.webp \"60%\")\nTaken at OTAKU PLAY STATION 3.0\nActually, this is my second time visiting OTAKU PLAY STATION."
+      },
+      "detail": true
+    },
+    {
+      "date": "2024-08-06",
+      "title": {
+        "zh": "minecraft神秘服务器初代",
+        "en": "Minecraft Mystery Server I"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "title": {
+        "zh": "初试Agent WorkBuddy",
+        "en": "Trying Out WorkBuddy"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2025-12-06",
+      "title": {
+        "zh": "ChatGPT实现电脑键盘操作手机",
+        "en": "ChatGPT Enables Controlling a Cell Phone Using a Computer Keyboard"
+      },
+      "body": {
+        "zh": "scrcpy",
+        "en": "scrcpy"
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "title": {
+        "zh": "DeepSeek网页版指导手电维修",
+        "en": "DeepSeek Web Version Guide to Flashlight Repair"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-10-19",
+      "title": {
+        "zh": "DeepSeek Harness双语字幕APK制作",
+        "en": "Creating Bilingual Subtitle APKs with DeepSeek Harness"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-10-21",
+      "title": {
+        "zh": "DeepSeek Harness修复路由器配置问题",
+        "en": "DeepSeek Harness Fixes Router Configuration Issues"
+      },
+      "body": {
+        "zh": "背景：家庭电脑通过以太网连接，进行LOL游戏时Ping跳动严重，Steam下载速度限制在2MB/s左右，测速 206Mbps。\n\nDS解决思路：本机网卡 → 网关 → DNS → 路由 → 对端 → CDN，并进行对照验证，每次改动前后跑同一套指标。通过局域网，DS很快找到了问题：修改路由器DNS为静态、游戏时关闭IPv6、PC网卡设置（减少微抖动），下图是效果对照。\n![效果对照](assets/media/img-my3xelwn-44dv.png \"60%\")\n\n未解决的：CGNAT是根因遗留，只有公网IPv4才能根治游戏NAT类型和高峰期UDP会话问题。",
+        "en": "Background: The home computer is connected via Ethernet. When playing League of Legends, there is significant ping fluctuation, and Steam download speeds are capped at around 2 MB/s, while the measured internet speed is 206 Mbps.\n\nDS Troubleshooting Approach: Local PC network card → Gateway → DNS → Router → Remote End → CDN. We verified the results by running the same set of metrics before and after each change. Through the local area network, DS quickly identified the issues: setting the router’s DNS to static, disabling IPv6 during gameplay, and adjusting the PC’s network card settings (to reduce micro-jitter). The image below shows a comparison of the results.\n![效果对照](assets/media/img-my3xgwhp-0jri.png \"60%\")\n\nUnresolved: CGNAT is the root cause; only a public IPv4 address can completely resolve issues related to game NAT types and UDP sessions during peak hours."
+      },
+      "detail": true
+    },
+    {
+      "date": "2026-11-01",
+      "title": {
+        "zh": "DeepSeek Harness EZ2AC谱面转换BMS",
+        "en": "DeepSeek Harness EZ2AC Spectrum-to-BMS Conversion"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "title": {
+        "zh": "DeepSeek Panasonic SX1 笔记本正版系统及驱动安装",
+        "en": "Installing the Genuine Operating System and Drivers on the DeepSeek Panasonic SX1 Laptop"
+      },
+      "body": {
+        "zh": "背景：一台来自二手市场的松下CF-SX1GDHYS原装笔记本，带光驱，买家安装的非官方中文版，机身背面有系统密钥。\n\n安装正版系统和驱动思路：\n1. 先查官方来源：从松下官网抓型号/版本/直链\n2. 一切下载都用哈希/字节数校验\n3. 依赖和顺序：驱动组件应从底层驱动开始安装\n\n目前所有功能除Fn功能完好。\n\n遇到的bug：Fn键驱动时好时坏，可能是硬件老化/EC 故障或某个依赖组件未完成首次初始化。Fn键功能可以在Dashboard for Panasonic PC直接使用。\n![Panasonic CF-SX1](assets/media/img-my3x09wo-7ip1.webp \"60%\")\n",
+        "en": "Background: A genuine Panasonic CF-SX1GDHYS laptop purchased from the secondhand market, equipped with an optical drive. The buyer had installed an unofficial Chinese version of the operating system, and the system key is printed on the back of the laptop.\n\nApproach to Installing Genuine Software and Drivers:\n1. First, check official sources: Retrieve the model number, version, and direct download link from the Panasonic official website.\n2. Verify all downloads using hash values or byte counts.\n3. Dependencies and order: Driver components should be installed starting with the low-level drivers.\n\nCurrently, all functions are working properly except for the Fn function.\n\nBugs encountered: The Fn key driver is intermittent; this may be due to hardware aging, an EC fault, or a dependency component failing to complete its initialization. The Fn key functions work directly in Dashboard for Panasonic PC.\n![Panasonic CF-SX1](assets/media/img-my3x0ex8-pa51.webp \"60%\")\n"
+      },
+      "detail": true
+    },
+    {
+      "date": "2026-11-06",
+      "title": {
+        "zh": "DeepSeek Harness反向搜图（未解决）",
+        "en": "DeepSeek Harness Reverse Image Search (Unresolved)"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "title": {
+        "zh": "DeepSeek Harness 反向搜索歌曲（未完成）",
+        "en": "DeepSeek Harness: Reverse Song Search (Unfinished)"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "title": {
+        "zh": "DeepSeek Harness vita3k模拟器运行psv游戏并破解",
+        "en": "DeepSeek Harness Runs PSV Games on the vita3k Emulator and Cracks Them"
+      },
+      "body": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "title": {
+        "zh": "zerotier+sunshine+moonlight实现远端/本地串流控制电脑",
+        "en": "Using Zerotier, Sunshine, and Moonlight to Stream and Control a Computer Remotely or Locally"
+      },
+      "body": {
+        "zh": "目标：实现笔记本在任何地点进行远程连接桌面电脑进行操作\n\n安装方法（主机端/PC）：\n1. 安装 Sunshine 官方 MSI 安装包，保持默认路径（非常重要），并到https://localhost:47990创建管理员账号。\n2. 安装 ZeroTier，注册并创建后加入网络 （十六位ID），再到 Central 中授权，并把 Managed IP 设为固定地址（如 10.219.**.**）。\n3. 在防火墙中放行 Sunshine：放行 TCP 47984,47989,47990,48010、UDP 47998,47999,48000,48002,48010，并将 -Profile Any 设为所有网络配置文件。\n4. 把电源设置为“从不睡眠”\n\n安装方法（客户端/笔记本）\n1. 安装 ZeroTier，加入同一网络（十六位ID），再在 Central 中完成授权。\n2. 安装 Moonlight，点 `+`，填写主机 IP：在局域网填 192.168.x.x，在外填 10.219.**.**。\n3. 点击主机后会显示 4 位 PIN，在主机上打开https://localhost:47990/pin，并输入该 PIN。\n\n注意事项：\n1. 经测试，本地局域网（如wifi），无需驱动zerotier进行中转，主机端仅需启动sunshine服务，客户端仅需启动moonlight。\n2. 若不处于局域网环境（例如在商店、饭店等）非常不建议使用公共wifi进行连接，一是网络质量差，大部分公共网络没有公网IP，若不使用moon中转延迟高达500ms或断连，二是网络安全性差。建议在外使用手机流量进行远程访问（打开IPv6）。\n3. 建议出发前先查zerotier-cli peers，确认主机显示 DIRECT。显示 RELAY 时无法串流",
+        "en": "Goal: Enable a laptop to remotely connect to and operate a desktop computer from any location\n\nInstallation Instructions (Host/PC):\n1. Install the official Sunshine MSI installer, keeping the default installation path (very important), and go to https://localhost:47990 to create an administrator account.\n2. Install ZeroTier, register and create an account, then join the network (using the 16-digit ID). Next, authorize it in Central and set the Managed IP to a static address (e.g., 10.219.**.**).\n3. Allow Sunshine through your firewall: allow TCP ports 47984, 47989, 47990, 48010 and UDP ports 47998, 47999, 48000, 48002, 48010, and set -Profile Any to apply to all network profiles.\n4. Set the power settings to “Never Sleep.”\n\nInstallation Instructions (Client/Laptop)\n1. Install ZeroTier, join the same network (16-digit ID), and then complete authorization in Central.\n2. Install Moonlight, tap `+`, and enter the host IP: use 192.168.x.x on a local area network, or 10.219.**.** when outside the network.\n3. Clicking the host will display a 4-digit PIN. Openhttps://localhost:47990/pin on the host and enter that PIN.\n\nImportant Notes:\n1. Testing has shown that on a local area network (such as Wi-Fi), no Zerotier driver is required for relaying; on the host, simply start the Sunshine service, and on the client, simply start Moonlight.\n2. If you are not on a local area network (e.g., in a store or restaurant), we strongly advise against using public Wi-Fi for connections. First, network quality is poor; most public networks do not have a public IP address, and without using Moonlight as a relay, latency can reach up to 500 ms or result in disconnections. Second, network security is poor. We recommend using your mobile data for remote access while outside (with IPv6 enabled).\n3. Before leaving, check the zerotier-cli peers to confirm that the host displays “DIRECT.” Streaming is not possible when “RELAY” is displayed."
+      },
+      "detail": true
+    },
+    {
+      "date": "2026-12-08",
+      "title": {
+        "zh": "DeepSeek Harness、CodeX+ChatGPT 6.2Astra接入图形化界面进行3D建模",
+        "en": "DeepSeek Harness, CodeX+ChatGPT 6.2, and Astra Integrated into a Graphical Interface for 3D Modeling"
+      },
+      "body": {
+        "zh": "初试CodeX + ChatGPT（中转站）",
+        "en": "First Try with CodeX + ChatGPT (Relay Station)"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "title": {
+        "zh": "CodeX+GLM5.3flash 文件破解",
+        "en": "Cracking the CodeX+GLM 5.3 Flash File"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "title": {
+        "zh": "DeepSeek Harness修复笔记本电脑中文显示bug",
+        "en": "DeepSeek Harness Fixes Chinese Display Bug on Laptops"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "title": {
+        "zh": "DeepSeek Harness解决键盘/鼠标驱动冲突问题",
+        "en": "DeepSeek Harness Resolves Keyboard/Mouse Driver Conflicts"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "title": {
+        "zh": "SITE OFFSET ARCHIVE 启动",
+        "en": "SITE OFFSET ARCHIVE Start"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2023-11-09",
+      "title": {
+        "zh": "初到南京鸽屋咕咕咕",
+        "en": "First Visit to the Nanjing Pigeon House: Coo Coo Coo"
+      },
+      "body": {
+        "zh": "拍摄于金銮大厦\n![2023_11_09_13_41_IMG_3226](assets/media/img-mxkblztz-zd04.webp \"60%\")\n",
+        "en": "Taken at Jinluan Tower\n![2023_11_09_13_41_IMG_3226](assets/media/img-mxkbmyf4-m16p.webp \"60%\")\n"
+      },
+      "detail": true
+    },
+    {
+      "date": "2025-04-08",
+      "title": {
+        "zh": "初到上海烈火游戏机娱乐",
+        "en": "First Visit to Shanghai Liehuo Arcade"
+      },
+      "body": {
+        "zh": "拍摄于江宁路\n![IMG_20250408_114421](assets/media/img-mxkbpy7l-3ptu.webp \"60%\")\n",
+        "en": "Taken on Jiangning Road\n![IMG_20250408_114421](assets/media/img-mxkbqgtl-gh4y.webp \"60%\")\n"
+      },
+      "detail": true
+    },
+    {
+      "date": "2026-01-05",
+      "title": {
+        "zh": "初到无锡树屋音游",
+        "en": "My First Visit to Wuxi Treehouse Music Game"
+      },
+      "body": {
+        "zh": "拍摄于锡上mono\n![20260105_143031677](assets/media/img-mxkby2p5-bbtd.webp \"60%\")\n",
+        "en": "Taken at Xishang Mono\n![20260105_143031677](assets/media/img-mxkbz3pz-0ibt.webp \"60%\")\n"
+      },
+      "detail": true
+    },
+    {
+      "date": "2026-05-03",
+      "title": {
+        "zh": "皆传初合格",
+        "en": "kaiden初合格"
+      },
+      "body": {
+        "zh": "![皆传初合格](assets/media/img-mxyevp9h-n9uk.webp \"90%\")\n",
+        "en": "![皆传初合格](assets/media/img-mxyevsh8-mm8l.webp \"90%\")\n"
+      },
+      "detail": true
+    },
+    {
+      "date": "2021-07-04",
+      "title": {
+        "zh": "CS:GO bhop 服务器",
+        "en": "CS:GO Bhop Server"
+      },
+      "body": {
+        "zh": "仅存活半年",
+        "en": "Survived for only half a year"
+      }
+    },
+    {
+      "date": "2021-12-04",
+      "title": {
+        "zh": "CS:GO surf 服务器",
+        "en": "CS:GO Surf Server"
+      },
+      "body": {
+        "zh": "仅存活一年",
+        "en": "Lived for only one year"
+      }
+    },
+    {
+      "date": "2026-01-19",
+      "title": {
+        "zh": "minecraft神秘服务器二代",
+        "en": "Minecraft Mystery Server Ⅱ"
+      },
+      "body": {
+        "zh": "正在运行中...",
+        "en": "Running..."
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "title": {
+        "zh": "moonlight串流bug修复",
+        "en": "Bug fixes for Moonlight streaming"
+      },
+      "body": {
+        "zh": "重装moonlight后修复",
+        "en": "Fixed after reinstalling Moonlight"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "title": {
+        "zh": "deepseekv4.1flash 1017开发海拔小工具（APK）",
+        "en": "deepseekv4.1 Flash Altitude Widget (APK)"
+      },
+      "body": {
+        "zh": "",
+        "en": ""
+      }
+    },
+    {
+      "date": "2022-06-20",
+      "title": {
+        "zh": "键盘按键显示小程序",
+        "en": "Keyboard Key Display Mini-Program"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2021-03-16",
+      "title": {
+        "zh": "音乐product1",
+        "en": "Music product1"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2016-08-28",
+      "title": {
+        "zh": "节奏大师4k自制谱发布",
+        "en": "Rhythm Master 4K Custom Charts Released"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2015-08-25",
+      "title": {
+        "zh": "我的第一个游戏视频",
+        "en": "My First Game Video"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "title": {
+        "zh": "GPT6.3Astra解压封装视频文件",
+        "en": "GPT6.3Astra: Unzipping and Packing Video Files"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2015-08-03",
+      "title": {
+        "zh": "IPhone4s成功降级6.1.3",
+        "en": "iPhone 4s Successfully Downgraded to 6.1.3"
+      },
+      "body": {
+        "zh": "![2015-08-03 170916](assets/media/img-mxvsz0pu-19bn.webp \"60%\")\n",
+        "en": "![2015-08-03 170916](assets/media/img-mxvsz2ls-hc1k.webp \"60%\")\n"
+      },
+      "detail": true
+    },
+    {
+      "date": "2026-12-20",
+      "title": {
+        "zh": "workbuddy+dpsk 创建本地下载速度计算器",
+        "en": "workbuddy+dpsk: Create a Local Download Speed Calculator"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "title": {
+        "zh": "Jailbreak DPSK flash1214",
+        "en": "Jailbreak DPSK flash1214"
+      },
+      "body": {
+        "zh": "使用Magpie+Claude，Api来自中转站",
+        "en": "Using Magpie+Claude; API provided by the relay station"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "title": {
+        "zh": "workbuddy+ds整理新阅读流程",
+        "en": "workbuddy+ds Organizes a New Reading Process"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "title": {
+        "zh": "自动化监测AI API中转站网站",
+        "en": "Automated Monitoring AI API Hub Website"
+      },
+      "body": {
+        "zh": "wip",
+        "en": "wip"
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "title": {
+        "zh": "IIDX转盘(turntable)调节思路",
+        "en": "Approaches to Adjusting the IIDX Turntable"
+      },
+      "body": {
+        "zh": "起因：机厅转盘无法调节阻尼，同向快速击打无法识别\n\n限制条件：PC + iidxhook BIO2 原厂信号链\n\n修改方法：直接修改 iidxhook-XX.conf 的 io.tt_multiplier 字段，默认 1.0。>1 更灵敏、<1 更钝；对两侧同时生效，不是单侧。\n\n其他：若是 PC + Spice2x 方案，spicetools.xml 模拟轴 sensivity/multiplier/deadzone；数字 TT 用 sp2x-iidxdigitalttsens。若是旧街机（原厂信号，26 Rootage 及以前），则无法在软件层修改。需要考虑阻尼方案。\n![旋转编码器-仅旋转作用](assets/media/img-my3w4ldq-z8zd.webp \"60%\")\n![齿轮盘](assets/media/img-my3w4oc2-e3au.webp \"60%\")\n![实际由两个传感器工作](assets/media/img-my3w4qt0-1ic2.webp \"60%\")\n\n关于转盘的详细工作原理：https://lay.bm5keys-forever.com/en/2021/08/turntable_system/\n",
+        "en": "Cause: The arcade cabinet’s turntable cannot be adjusted for damping, and rapid taps in the same direction are not recognized.\n\nRequirements: PC + iidxhook BIO2 stock signal chain\n\nSolution: Directly modify the `io.tt_multiplier` field in `iidxhook-XX.conf` (default: 1.0). Values greater than 1 increase sensitivity; values less than 1 decrease sensitivity. This applies to both sides simultaneously, not just one side.\n\nAdditional Notes: For the PC + Spice2x setup, adjust the analog joystick sensitivity, multiplier, and deadzone in spicetools.xml; for digital TTs, use sp2x-iidxdigitalttsens. For older arcade machines (using the original signal chain, such as the 26 Rootage and earlier models), adjustments cannot be made at the software level. A mechanical damping solution must be considered.\n![旋转编码器-仅旋转作用](assets/media/img-my3w4tq4-ep9s.webp \"60%\")\n![齿轮盘](assets/media/img-my3w4wie-q9jk.webp \"60%\")\n![实际由两个传感器工作](assets/media/img-my3w4zeo-jzgb.webp \"60%\")\n\nDetailed Operating Principles of the Turntable:https://lay.bm5keys-forever.com/en/2021/08/turntable_system/"
+      },
+      "detail": true
+    },
+    {
+      "date": "2026-09-01",
+      "title": {
+        "zh": "deepseek指导使用音频分离工具（逆向音乐工程）",
+        "en": "deepseek Guide to Using Audio Separation Tools (Reverse Music Engineering)"
+      },
+      "body": {
+        "zh": "Anaconda Prompt",
+        "en": "Anaconda Prompt"
+      }
+    }
+  ],
+  "links": [
+    {
+      "title": {
+        "zh": "SHIKI 个人站镜像",
+        "en": "SHIKI site mirror"
+      },
+      "url": "https://mirror.bms.ms/shiki2.sakura.ne.jp/",
+      "category": {
+        "zh": "游戏",
+        "en": "games"
+      }
+    },
+    {
+      "title": {
+        "zh": "jyywiki 课程档案",
+        "en": "jyywiki course archive"
+      },
+      "url": "https://jyywiki.cn/",
+      "category": {
+        "zh": "博客",
+        "en": "blogs"
+      }
+    },
+    {
+      "url": "http://endless957.com/",
+      "title": {
+        "zh": "LR2吧主站",
+        "en": "Other LR2 Personal Sites"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "games"
+      }
+    },
+    {
+      "url": "https://1q43.blog/",
+      "title": {
+        "zh": "评论尸blog（虹线）",
+        "en": "Rainbow Line"
+      },
+      "category": {
+        "zh": "博客",
+        "en": "blogs"
+      }
+    },
+    {
+      "url": "https://djlain.com/",
+      "title": {
+        "zh": "非常好同人资源仓库",
+        "en": "An Excellent Fanwork Resource Repository"
+      },
+      "category": {
+        "zh": "资源站",
+        "en": "resources"
+      }
+    },
+    {
+      "url": "https://www.aerolopa.com/",
+      "title": {
+        "zh": "AeroLOPA",
+        "en": "AeroLOPA"
+      },
+      "category": {
+        "zh": "其他",
+        "en": "others"
+      }
+    },
+    {
+      "url": "https://hakula.xyz/",
+      "title": {
+        "zh": "BMS资源站",
+        "en": "BMS Resource Center"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "games"
+      }
+    },
+    {
+      "url": "https://chuchy.neocities.org/leggendaria.altervista.org/",
+      "title": {
+        "zh": "神秘音乐游戏资源下载站",
+        "en": "Mystery Music Game Resource Download Site"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "games"
+      }
+    },
+    {
+      "url": "https://doujinstyle.com/",
+      "title": {
+        "zh": "同人音乐下载站",
+        "en": "Doujin Music Download Site"
+      },
+      "category": {
+        "zh": "资源站",
+        "en": "resources"
+      }
+    },
+    {
+      "url": "https://reticulatingsplin.es/",
+      "title": {
+        "zh": "T2/Linux linux theme music",
+        "en": "T2/Linux linux theme music"
+      },
+      "category": {
+        "zh": "其他",
+        "en": "others"
+      }
+    },
+    {
+      "url": "https://putty.software",
+      "title": {
+        "zh": "PuTTY站点地址",
+        "en": "PuTTY official website"
+      },
+      "category": {
+        "zh": "其他",
+        "en": "others"
+      }
+    },
+    {
+      "url": "https://www.newgrounds.com/portal/view/301661",
+      "title": {
+        "zh": "PPGD: Battle in Megaville",
+        "en": "PPGD: Battle in Megaville"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "games"
+      }
+    },
+    {
+      "url": "https://stickpage.com/",
+      "title": {
+        "zh": "火柴人",
+        "en": "stickpage"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "games"
+      }
+    },
+    {
+      "url": "https://bmssearch.net/",
+      "title": {
+        "zh": "BMS资源搜索",
+        "en": "BMS Resource Search"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "games"
+      }
+    },
+    {
+      "url": "https://www.ruanyifeng.com/",
+      "title": {
+        "zh": "阮一峰的个人网站",
+        "en": "Ruan Yifeng's Personal Website"
+      },
+      "category": {
+        "zh": "博客",
+        "en": "blogs"
+      }
+    },
+    {
+      "url": "http://bbs.itzmx.com/",
+      "title": {
+        "zh": "IT技术交流论坛",
+        "en": "IT Technology Exchange Forum"
+      },
+      "category": {
+        "zh": "bbs",
+        "en": "bbs"
+      }
+    },
+    {
+      "url": "https://axutongxue.com/",
+      "title": {
+        "zh": "阿虚同学的储物间",
+        "en": "A Xu's Storage Room"
+      },
+      "category": {
+        "zh": "资源站",
+        "en": "resources"
+      }
+    },
+    {
+      "url": "http://www.vgdiy.com/bbs/",
+      "title": {
+        "zh": "电玩DIY论坛",
+        "en": "Video Game DIY Forum"
+      },
+      "category": {
+        "zh": "bbs",
+        "en": "bbs"
+      }
+    },
+    {
+      "url": "https://www.ppxclub.com/",
+      "title": {
+        "zh": "琵琶行论坛",
+        "en": "PPXCLUB"
+      },
+      "category": {
+        "zh": "bbs",
+        "en": "bbs"
+      }
+    },
+    {
+      "url": "https://aixxe.net/",
+      "title": {
+        "zh": "AIXXE的博客",
+        "en": "AIXXE's blog"
+      },
+      "category": {
+        "zh": "博客",
+        "en": "blogs"
+      }
+    },
+    {
+      "url": "https://zombieden.cn/",
+      "title": {
+        "zh": "僵尸乐园",
+        "en": "zombieden"
+      },
+      "category": {
+        "zh": "bbs",
+        "en": "bbs"
+      }
+    },
+    {
+      "url": "https://www.webdesignmuseum.org/",
+      "title": {
+        "zh": "Web Design Museum",
+        "en": "Web Design Museum"
+      },
+      "category": {
+        "zh": "其他",
+        "en": "others"
+      }
+    },
+    {
+      "url": "https://iidx.org/",
+      "title": {
+        "zh": "IIDX.org",
+        "en": "IIDX.org"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "games"
+      }
+    },
+    {
+      "url": "https://xby.ysepan.com/",
+      "title": {
+        "zh": "小白小宇的网盘",
+        "en": "小白小宇's Cloud Storage"
+      },
+      "category": {
+        "zh": "游戏",
+        "en": "games"
+      }
+    },
+    {
+      "url": "https://www.principiaprogrammatica.com/",
+      "title": {
+        "zh": "principiaprogrammatica",
+        "en": "principiaprogrammatica"
+      },
+      "category": {
+        "zh": "博客",
+        "en": "blogs"
+      }
+    },
+    {
+      "url": "https://ksfclan.com/",
+      "title": {
+        "zh": "ksfclan",
+        "en": "ksfclan"
+      },
+      "category": {
+        "zh": "bbs",
+        "en": "bbs"
+      }
+    }
+  ],
+  "updated": "2026-12-28T11:02:45.184Z",
+  "linkCategories": [
+    {
+      "zh": "博客",
+      "en": "blogs"
+    },
+    {
+      "zh": "资源站",
+      "en": "resources"
+    },
+    {
+      "zh": "游戏",
+      "en": "games"
+    },
+    {
+      "zh": "其他",
+      "en": "others"
+    },
+    {
+      "zh": "bbs",
+      "en": "bbs"
+    }
+  ]
+};
