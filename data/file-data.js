@@ -8,8 +8,8 @@ window.OffsetArchive.fileData = {
       "en": "—In quoting others, we cite ourselves."
     },
     "about": {
-      "zh": "——上传正在进行中的作品、重见天日的旧物、以及其他乱七八糟。\n\nOFFSET ARCHIVE文章均由本人手写撰写或亲自校对。\n\nSpecial Thanks：\n本网页框架由 CodeX（GPT-6.3 Astra）、WorkBuddy（DeepSeek V4.1-Flash）与 DeepSeek Harness（DeepSeek V4.1-Flash）共同构建。",
-      "en": "—Upload works in progress, Rediscovered relics, And other random shit.\n\nAll articles on OFFSET ARCHIVE are handwritten or personally proofread by me.\n\nSpecial Thanks:\nThe framework for this webpage was built collaboratively by CodeX (GPT-6.3 Astra), WorkBuddy (DeepSeek V4.1-Flash), and DeepSeek Harness (DeepSeek V4.1-Flash)."
+      "zh": "——上传正在进行中的作品、重见天日的旧物、以及其他乱七八糟。\n\n\nOFFSET ARCHIVE文章均由本人手写撰写或亲自校对。\n\n\nSpecial Thanks：\n本网页框架由 CodeX（GPT-6.3 Astra）、WorkBuddy（DeepSeek V4.1-Flash）与 DeepSeek Harness（DeepSeek V4.1-Flash）共同构建。",
+      "en": "—Upload works in progress, Rediscovered relics, And other random shit.\n\n\nAll articles on OFFSET ARCHIVE are handwritten or personally proofread by me.\n\n\nSpecial Thanks:\nThe framework for this webpage was built collaboratively by CodeX (GPT-6.3 Astra), WorkBuddy (DeepSeek V4.1-Flash), and DeepSeek Harness (DeepSeek V4.1-Flash)."
     },
     "featured": "surfmap"
   },
@@ -158,7 +158,7 @@ window.OffsetArchive.fileData = {
       },
       "body": {
         "zh": "一代服务器运行一年搬家了，地图已保存。\n\n此服务器仅供受邀请朋友游玩，不开放IP地址。\n\n服务器信息：京东云2核CPU，4GB内存，5Mbps带宽，Linux Ubuntu22.04系统。带有简单光影材质包，仅安装地图、背包、create mod。使用crontab每天4点备份一次地图。\n\n服务器将在2027-01-19到期。",
-        "en": "The first-generation server ran for a year before being moved; the map has been saved.\n\nThis server is for invited friends only; the IP address is not publicly available.\n\nServer specifications: JD Cloud—2-core CPU, 4GB RAM, 5Mbps bandwidth, running Linux Ubuntu 22.04. Includes a basic shader and texture pack; only the map, backpack, and “create” mod are installed.crontab backs up the map once a day at 4:00 a.m.\n\nThe server will expire on January 19, 2027."
+        "en": "The first-generation server ran for a year before being moved; the map has been saved.\n\nThis server is for invited friends only; the IP address is not publicly available.\n\nServer specifications: JD Cloud—2-core CPU, 4GB RAM, 5Mbps bandwidth, running Linux Ubuntu 22.04. Includes a basic shader and texture pack; only the map, backpack, and “create” mod are installed. Crontab backs up the map once a day at 4:00 a.m.\n\nThe server will expire on January 19, 2027."
       }
     }
   ],
@@ -925,7 +925,7 @@ window.OffsetArchive.fileData = {
       }
     }
   ],
-  "updated": "2026-12-29T09:20:55.200Z",
+  "updated": "2026-12-29T09:36:02.155Z",
   "linkCategories": [
     {
       "zh": "博客",

@@ -262,6 +262,13 @@ footer [aria-pressed=true] {color:var(--accent);}
 .status {display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:baseline;}
 .status .store {font:11px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--accent);white-space:nowrap;}
 .status .store.is-disk {color:var(--phosphor);}
+.export-check {margin:10px 0 0;padding:10px 12px;border:1px solid var(--edge);background:#12170f;color:var(--ink);font:12px/1.6 var(--mono);}
+.export-check-head {display:flex;align-items:baseline;gap:8px 12px;flex-wrap:wrap;}
+.export-check-head strong {color:var(--accent);letter-spacing:.04em;}
+.export-check-head span {flex:1;min-width:180px;color:var(--phosphor);}
+.export-check-head button {font:11px var(--mono);}
+.export-check ul {margin:8px 0 0;padding-left:18px;max-height:150px;overflow:auto;}
+.export-check li {margin:2px 0;}
 .ed-tabs {padding:16px 0;border-block:1px solid var(--line);margin:12px 0 20px;}
 .ed-list {margin:14px 0;}
 .ed-hint {margin:-4px 0 14px;color:var(--dim);font-size:12px;line-height:1.6;}
