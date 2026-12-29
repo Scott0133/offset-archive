@@ -534,19 +534,19 @@ window.OffsetArchive.fileData = {
         "en": "Jailbreak DPSK flash1214"
       },
       "body": {
-        "zh": "使用Magpie+Claude，Api来自中转站",
+        "zh": "使用Magpie+Claude，API来自中转站",
         "en": "Using Magpie+Claude; API provided by the relay station"
       }
     },
     {
       "date": "2026-12-23",
       "title": {
-        "zh": "workbuddy+ds整理新阅读流程",
-        "en": "workbuddy+ds Organizes a New Reading Process"
+        "zh": "workbuddy+ds整理阅读流程",
+        "en": "workbuddy+ds Organizes a Reading Process"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "详见作品",
+        "en": "See the works for details."
       }
     },
     {
@@ -581,6 +581,17 @@ window.OffsetArchive.fileData = {
       "body": {
         "zh": "Anaconda Prompt",
         "en": "Anaconda Prompt"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "title": {
+        "zh": "offset-archive 正式上线",
+        "en": "offset-archive is now live"
+      },
+      "body": {
+        "zh": "",
+        "en": ""
       }
     }
   ],
@@ -872,7 +883,7 @@ window.OffsetArchive.fileData = {
       }
     }
   ],
-  "updated": "2026-12-28T11:02:45.184Z",
+  "updated": "2026-12-29T06:28:44.761Z",
   "linkCategories": [
     {
       "zh": "博客",
