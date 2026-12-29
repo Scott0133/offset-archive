@@ -66,10 +66,11 @@
     const src = srcOf(w.image, data.media);
     if(!src) return '';
     const thumb = thumbPath(src,'thumbs');
-    if(!thumb) return `<div class="detail-img"><img src="${e(src)}" alt=""></div>`;
+    // A draft's data URL or an external cover has no generated thumbnail, but it is still the
+    // same click-to-enlarge control. Only the displayed source changes, never its behaviour.
     return `<div class="detail-img"><button type="button" class="detail-open" data-load-original
         data-figure="${workNo(w)}" aria-label="${t('查看原图','View the full image')}" title="${t('点击查看原图','Click to view the full image')}">
-        <img src="${e(thumb)}" data-original="${e(src)}" data-fallback="${e(src)}" alt="">
+        <img src="${e(thumb||src)}" data-original="${e(src)}"${thumb?` data-fallback="${e(src)}"`:''} alt="">
         <span class="detail-hint" aria-hidden="true">${t('点击查看原图','Click for the full image')}</span></button></div>`;
   }
   // Original artwork opens in a modal of its own, at the file's pixel size and only capped by

@@ -4,11 +4,11 @@
     "name": "OFFSET ARCHIVE",
     "intro": {
       "zh": "—— 在引用他人时，我们引用自己。",
-      "en": "—— In quoting others, we cite ourselves."
+      "en": "—In quoting others, we cite ourselves."
     },
     "about": {
-      "zh": "上传正在进行中的作品、重见天日的旧物、以及其他乱七八糟。",
-      "en": "Upload works in progress, Rediscovered relics, And other random shit."
+      "zh": "——上传正在进行中的作品、重见天日的旧物、以及其他乱七八糟。\n\nOFFSET ARCHIVE文章均由本人手写撰写或亲自校对。\n\nSpecial Thanks：\n本网页框架由 CodeX（GPT-6.3 Astra）、WorkBuddy（DeepSeek V4.1-Flash）与 DeepSeek Harness（DeepSeek V4.1-Flash）共同构建。",
+      "en": "—Upload works in progress, Rediscovered relics, And other random shit.\n\nAll articles on OFFSET ARCHIVE are handwritten or personally proofread by me.\n\nSpecial Thanks:\nThe framework for this webpage was built collaboratively by CodeX (GPT-6.3 Astra), WorkBuddy (DeepSeek V4.1-Flash), and DeepSeek Harness (DeepSeek V4.1-Flash)."
     },
     "featured": "surfmap"
   },
@@ -116,6 +116,48 @@
       "body": {
         "zh": "本工具为个人使用习惯定制，相关思路供参考：\n如何使用：\n1.可供阅读的资料入库（放入阅读文件夹）\n2.处理文档并建立档案（L0-L3级别处理）\n3.确认归类\n4.与大模型讨论/评论（可选）\n5.跨篇分析/沉淀（详细阅读，可选）\n6.收尾退出（明确的退出阅读指令）\n\n遇到的一些问题：\n1.大部分文章可直接贴网址阅读，小部分无法下载，丢pdf给agent也可处理。\n\n相关详细思维导图如下：\n![阅读思维导图](assets/media/img-my74a44d-btml.webp \"60%\")\n",
         "en": "This tool is customized to individual usage habits; the following ideas are provided for reference:\nHow to Use:\n1. Import materials for reading (place them in the “Reading” folder)\n2. Process documents and create files (L0–L3 processing levels)\n3. Confirm categorization\n4. Discuss/comment with the large model (optional)\n5. Cross-article analysis/synthesis (detailed reading, optional)\n6. Wrap up and exit (use a clear command to stop reading)\n\nSome issues encountered:\n1. Most articles can be read directly by pasting the URL; a small number cannot be downloaded, but you can provide the PDF to the agent for processing.\n\nThe detailed mind map is as follows:\n![阅读思维导图](assets/media/img-my74a8m5-ksoe.webp \"60%\")\n"
+      }
+    },
+    {
+      "id": "audio",
+      "date": "2022-01-04",
+      "image": "assets/media/img-my8e4goz-3x10.webp",
+      "title": {
+        "zh": "音频搭配方案的声学合理性",
+        "en": "Acoustic Rationale for Audio System Configurations"
+      },
+      "category": {
+        "zh": "声学",
+        "en": "Acoustics"
+      },
+      "summary": {
+        "zh": "桌面音频解决方案",
+        "en": "Desktop Audio Solutions"
+      },
+      "body": {
+        "zh": "从2021年底时，尝试过多种音频方案。（封面图片为方案3整体线路）\n\n2021年底-2026年底搭配过：\n\n1）笔记本电脑usb口-usb转同轴配件-同轴线-七彩虹C4播放器做解码器-3.5mm音频口-耳机/其他音响（效果还行，线材/屏蔽不稳定）\n\n2）台式电脑声卡-光纤出口-光纤线-数模转换器（R/L）口-RCA莲花线-功率放大器（bose 1705，外加300w220v转100v变压器做电源）-铜屏蔽线-bose101vm全频音响（延迟高，音乐表现很好）\n\n3）台式电脑声卡front口-3.5mm转双莲花线-功率放大器（bose 1705，外加300w220v转100v变压器做电源）-铜屏蔽线-bose101vm全频音响/onkyo d-ps100全频音响（低延迟，音乐效果取决于声卡表现）\n\n4）2.1蓝牙音响（延迟最高，不太适合及时性强的游戏）\n\n理论上：模拟直通小于1ms（方案3）；USB DAC约数毫秒到十几ms（方案1）；光纤加独立DAC可能数ms到几十ms（方案2）；蓝牙100–300ms（方案4），因此打音乐游戏最佳选择方案3，追求音乐质量可选方案2。\n\n未来会探索更多可行方案。",
+        "en": "Since late 2021, I’ve tried various audio setups. (The cover image shows the overall circuit for Setup 3.)\n\nFrom late 2021 to late 2026, I used the following setups:\n\n1) Laptop USB port → USB-to-coaxial adapter → coaxial cable → Colorful C4 player as a DAC → 3.5mm audio jack → headphones/other speakers (sound quality was decent, but cable quality and shielding were inconsistent)\n\n2) Desktop computer sound card – optical output – optical cable – D/A converter (R/L) ports – RCA cables – power amplifier (Bose 1705, with a 300W 220V-to-100V transformer used as the power supply) – shielded copper cable – Bose 101VM full-range speakers (high latency, but excellent musical performance)\n\n3) Desktop computer sound card front ports – 3.5mm to dual RCA adapter – power amplifier (Bose 1705, powered by an external 300W 220V to 100V transformer) – shielded copper cable – Bose 101VM full-range speakers / Onkyo D-PS100 full-range speakers (low latency; music quality depends on the sound card’s performance)\n\n4) 2.1 Bluetooth speakers (highest latency; not well-suited for games requiring quick reactions)\n\nTheoretically: Analog pass-through is less than 1 ms (Option 3); USB DAC is approximately a few milliseconds to over ten milliseconds (Option 1); optical connection with a standalone DAC may range from a few milliseconds to several tens of milliseconds (Option 2); Bluetooth is 100–300 ms (Option 4). Therefore, Option 3 is the best choice for music games, while Option 2 is recommended for those prioritizing audio quality. \n\nWe will explore more viable options in the future."
+      }
+    },
+    {
+      "id": "server",
+      "date": "2026-01-19",
+      "image": "assets/media/img-my8g36sc-3838.webp",
+      "title": {
+        "zh": "Minecraft服务器",
+        "en": "Minecraft server"
+      },
+      "category": {
+        "zh": "服务器",
+        "en": "server"
+      },
+      "summary": {
+        "zh": "Minecraft神秘服务器二代",
+        "en": "Minecraft Mystery Server 2nd Generation"
+      },
+      "body": {
+        "zh": "一代服务器运行一年搬家了，地图已保存。\n\n此服务器仅供受邀请朋友游玩，不开放IP地址。\n\n服务器信息：京东云2核CPU，4GB内存，5Mbps带宽，Linux Ubuntu22.04系统。带有简单光影材质包，仅安装地图、背包、create mod。\n\n服务器将在2027-01-19到期。",
+        "en": "The first-generation server ran for a year before being moved; the map has been saved.\n\nThis server is for invited friends only; the IP address is not publicly available.\n\nServer specifications: JD Cloud—2-core CPU, 4GB RAM, 5Mbps bandwidth, running Linux Ubuntu 22.04. Includes a basic shader and texture pack; only the map, backpack, and “create” mod are installed.\n\nThe server will expire on January 19, 2027."
       }
     }
   ],
@@ -341,8 +383,8 @@
         "en": "SITE OFFSET ARCHIVE Start"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "特别感谢 Codex、WorkBuddy 与 DeepSeek Harness 在本网页框架构建过程中提供的支持。",
+        "en": "Special thanks to Codex, WorkBuddy, and DeepSeek Harness for their support in building the framework for this webpage."
       }
     },
     {
@@ -882,7 +924,7 @@
       }
     }
   ],
-  "updated": "2026-12-29T06:28:44.761Z",
+  "updated": "2026-12-29T08:38:00.171Z",
   "linkCategories": [
     {
       "zh": "博客",
