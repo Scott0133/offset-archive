@@ -100,7 +100,12 @@
     }
     // HTTP mode reads archive.json. The public build never reads or writes a browser
     // archive, so a visitor's old localStorage draft cannot mask a release.
-    const res = await fetch('data/archive.json');
+    // The generated public build stamps its content version into the document and appends it
+    // here, so a newly reloaded page cannot be served an older archive.json from the HTTP cache.
+    const versionMeta = document.querySelector('meta[name="offset-archive-version"]');
+    const version = versionMeta ? versionMeta.content : '';
+    const archiveUrl = 'data/archive.json' + (version ? '?v=' + encodeURIComponent(version) : '');
+    const res = await fetch(archiveUrl, { cache: 'no-store' });
     if (!res.ok) throw Error('HTTP '+res.status);
     return validate(await res.json());
   }
