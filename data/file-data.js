@@ -8,8 +8,8 @@ window.OffsetArchive.fileData = {
       "en": "—In quoting others, we cite ourselves."
     },
     "about": {
-      "zh": "——上传正在进行中的作品、重见天日的旧物、以及其他乱七八糟。\n\n\nOFFSET ARCHIVE文章均由本人手写撰写或亲自校对。\n\n\nSpecial Thanks：\n本网页框架由 CodeX（GPT-6.3 Astra）、WorkBuddy（DeepSeek V4.1-Flash）与 DeepSeek Harness（DeepSeek V4.1-Flash）共同构建。",
-      "en": "—Upload works in progress, Rediscovered relics, And other random shit.\n\n\nAll articles on OFFSET ARCHIVE are handwritten or personally proofread by me.\n\n\nSpecial Thanks:\nThe framework for this webpage was built collaboratively by CodeX (GPT-6.3 Astra), WorkBuddy (DeepSeek V4.1-Flash), and DeepSeek Harness (DeepSeek V4.1-Flash)."
+      "zh": "——上传正在进行中的作品、重见天日的旧物、以及其他乱七八糟。\n\n\nOFFSET ARCHIVE文章均由本人手写撰写或亲自校对。\n\n\nSpecial Thanks：\n本网页框架由 Codex（GPT-6.3 Astra）、WorkBuddy（DeepSeek V4.1-Flash）与 DeepSeek Harness（DeepSeek V4.1-Flash）共同构建。",
+      "en": "—Upload works in progress, Rediscovered relics, And other random shit.\n\n\nAll articles on OFFSET ARCHIVE are handwritten or personally proofread by me.\n\n\nSpecial Thanks:\nThe framework for this webpage was built collaboratively by Codex (GPT-6.3 Astra), WorkBuddy (DeepSeek V4.1-Flash), and DeepSeek Harness (DeepSeek V4.1-Flash)."
     },
     "featured": "surfmap"
   },
@@ -103,20 +103,20 @@ window.OffsetArchive.fileData = {
       "date": "2026-12-23",
       "image": "assets/media/img-my73gxe0-dako.jpg",
       "title": {
-        "zh": "workbuddy + ds 整理个人阅读工作流（wip）",
-        "en": "Workbuddy + DS: Organizing My Personal Reading Workflow (WIP)"
+        "zh": "workbuddy + dpsk 整理个人阅读工作流（wip）",
+        "en": "Workbuddy + DeepSeek: Organizing My Personal Reading Workflow (WIP)"
       },
       "category": {
         "zh": "工具",
         "en": "Tools"
       },
       "summary": {
-        "zh": "为什么会做这个：突然意识到，AI时代的阅读方式早已发生了变化。我们应从古法阅读过渡到AI辅助阅读，理由很简单，AI的注意力和阅读分析、信息检索能力等早已超过普通人类，因此将文章直接丢给Agent让其阅读并总结、归纳、拓展等，进而沉淀扩展自己的知识边界，这是一个可以实现的东西。",
+        "zh": "为什么会做这个：\n突然意识到，AI时代的阅读方式早已发生了变化。我们应从古法阅读过渡到AI辅助阅读，理由很简单，AI的注意力和阅读分析、信息检索能力等早已超过普通人类，因此将文章直接丢给Agent让其阅读并总结、归纳、拓展等，进而沉淀并拓展自己的知识边界，这是一个可以实现的东西。",
         "en": "Why I’m Doing This: I suddenly realized that the way we read in the AI era has already changed. We should transition from traditional reading methods to AI-assisted reading. The reason is simple: AI’s attention span, reading analysis, and information retrieval capabilities have long surpassed those of ordinary humans. Therefore, feeding articles directly to an agent so it can read, summarize, synthesize, and expand upon them—thereby deepening and broadening our own knowledge—is something that can be achieved."
       },
       "body": {
-        "zh": "本工具为个人使用习惯定制，相关思路供参考：\n如何使用：\n1.可供阅读的资料入库（放入阅读文件夹）\n2.处理文档并建立档案（L0-L3级别处理）\n3.确认归类\n4.与大模型讨论/评论（可选）\n5.跨篇分析/沉淀（详细阅读，可选）\n6.收尾退出（明确的退出阅读指令）\n\n遇到的一些问题：\n1.大部分文章可直接贴网址阅读，小部分无法下载，丢pdf给agent也可处理。\n\n相关详细思维导图如下：\n![阅读思维导图](assets/media/img-my74a44d-btml.webp \"60%\")\n",
-        "en": "This tool is customized to individual usage habits; the following ideas are provided for reference:\nHow to Use:\n1. Import materials for reading (place them in the “Reading” folder)\n2. Process documents and create files (L0–L3 processing levels)\n3. Confirm categorization\n4. Discuss/comment with the large model (optional)\n5. Cross-article analysis/synthesis (detailed reading, optional)\n6. Wrap up and exit (use a clear command to stop reading)\n\nSome issues encountered:\n1. Most articles can be read directly by pasting the URL; a small number cannot be downloaded, but you can provide the PDF to the agent for processing.\n\nThe detailed mind map is as follows:\n![阅读思维导图](assets/media/img-my74a8m5-ksoe.webp \"60%\")\n"
+        "zh": "为什么选用workbuddy，我认为目前它的文本阅读方面做的还不错，且免费。作为长期维护的项目来看，性价比相当高。\n\n本工具为个人使用习惯定制，相关思路供参考：\n\n如何使用：\n1.可供阅读的资料入库（放入阅读文件夹）\n2.处理文档并建立档案（L0-L3级别处理）\n3.确认归类\n4.与大模型讨论/评论（可选）\n5.跨篇分析/沉淀（详细阅读，可选）\n6.收尾退出（明确的退出阅读指令）\n\n从用户的角度来说，没有明确的固定流程，（如感兴趣的文章可以多次讨论分析，暂时搁置的文章也可以直接丢进去之后再做分析），方便灵活阅读文章。\n\n遇到的一些问题：\n1.大部分文章可直接贴网址阅读，小部分无法下载，丢pdf给agent也可处理。相关书籍的pdf阅读较复杂（OCR识别较慢），待解决。\n2.相关长视频等文本阅读，目前的方法是通过本地视频语音转录工具，转化为文字后再阅读，效率偏低。\n\n------------------------------------------------------------------------------20261231\n更新日志：添加【维护】功能，每十篇文章入库后，检查时间轴、状态、待决定项等。\n------------------------------------------------------------------------------\n\n相关详细思维导图如下：\n![mindmap1231](assets/media/img-myb8dkws-daqb.webp \"60%\")\n（持续更新）",
+        "en": "Why choose WorkBuddy? I think it currently does a pretty good job with text reading, and it’s free. As a project that requires long-term maintenance, it offers excellent value for the price.\n\nThis tool is customized to individual usage habits; the following guidelines are provided for reference:\n\nHow to Use:\n1. Import materials for reading (place them in the “Reading” folder)\n2. Process documents and create files (L0–L3 processing levels)\n3. Confirm categorization\n4. Discuss/comment with the large language model (optional)\n5. Cross-article analysis/synthesis (detailed reading, optional)\n6. Wrap up and exit (use a clear command to stop reading)\n\nFrom the user’s perspective, there is no fixed, rigid workflow (for example, articles of interest can be discussed and analyzed multiple times, while articles set aside for now can simply be added to the queue for later analysis), allowing for flexible and convenient reading.\n\nSome issues encountered:\n1. Most articles can be read directly by pasting the URL; a small number cannot be downloaded, but sending the PDF to the agent allows for processing. Reading PDFs of related books is more complex (due to slow OCR recognition) and remains to be resolved.\n2. For reading text from long videos and similar content, the current method involves using a local video-to-text transcription tool to convert the content into text before reading, which is relatively inefficient.\n\n------------------------------------------------------------------------------20261231\nChange Log: Added the [Maintenance] feature, which checks the timeline, status, pending items, and more after every ten articles are imported into the database.\n------------------------------------------------------------------------------\n\nThe detailed mind map is as follows:\n![mindmap1231](assets/media/img-myb8dqlb-6pcf.webp \"60%\")\n(work in progress)"
       }
     },
     {
@@ -925,7 +925,7 @@ window.OffsetArchive.fileData = {
       }
     }
   ],
-  "updated": "2026-12-29T09:36:02.155Z",
+  "updated": "2026-12-31T07:21:35.740Z",
   "linkCategories": [
     {
       "zh": "博客",
