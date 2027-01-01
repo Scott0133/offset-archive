@@ -159,6 +159,27 @@
         "zh": "一代服务器运行一年搬家了，地图已保存。\n\n此服务器仅供受邀请朋友游玩，不开放IP地址。\n\n服务器信息：京东云2核CPU，4GB内存，5Mbps带宽，Linux Ubuntu22.04系统。带有简单光影材质包，仅安装地图、背包、create mod。使用crontab每天4点备份一次地图。\n\n服务器将在2027-01-19到期。",
         "en": "The first-generation server ran for a year before being moved; the map has been saved.\n\nThis server is for invited friends only; the IP address is not publicly available.\n\nServer specifications: JD Cloud—2-core CPU, 4GB RAM, 5Mbps bandwidth, running Linux Ubuntu 22.04. Includes a basic shader and texture pack; only the map, backpack, and “create” mod are installed. Crontab backs up the map once a day at 4:00 a.m.\n\nThe server will expire on January 19, 2027."
       }
+    },
+    {
+      "id": "scrcpy",
+      "date": "2025-12-06",
+      "image": "assets/media/img-myclsckl-lrdc.webp",
+      "title": {
+        "zh": "电脑键盘控制手机输入",
+        "en": "Control Mobile Input Using a Computer Keyboard"
+      },
+      "category": {
+        "zh": "工具",
+        "en": "tools"
+      },
+      "summary": {
+        "zh": "原作者项目地址：https://github.com/Genymobile/scrcpy",
+        "en": "Original author's project URL: https://github.com/Genymobile/scrcpy"
+      },
+      "body": {
+        "zh": "原作者简介：This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does not require root access or an app installed on the device. It works on Linux, Windows, and macOS.\n\n起因：由于在手机（Android）上做笔记不方便，便试着通过电脑键盘无线方式（Windows10）输入到手机上。（这套方案在Agent时代似乎已过时）\n\n规划工具：ChatGPT（20251206）\n\n方案：scrcpy+ADB+Python。电脑运行python脚本，通过Wi-Fi/手机热点可将文字发送到安卓手机。\n\n安装流程：\n1、安卓手机打开USB调试\n2、数据线连接电脑USB接口和手机，授权电脑调试（'adb devices'）\n3、开启无线ADB（'adb tcpip 5555'）\n4、获取手机IP（假设IP为192.168.1.100）\n5、电脑执行（'adb connect 192.168.1.100:5555'），随后手机出现connected，拔掉USB线。（因为已开启无线调试，若不取掉USB线，会占用调试端口）\n6、电脑执行（'scrcpy'）\n\n之后再次使用便可以直接（'adb connect 手机IP:5555' | 'scrcpy')。\n\n测试视频：\n![输入测试](assets/videos/vid-9138e20f50eb45f4.mp4 \"60%\")",
+        "en": "About the Original Author: This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse. It does not require root access or an app installed on the device. It works on Linux, Windows, and macOS.\n\nBackground: Since taking notes on a smartphone (Android) is inconvenient, I tried entering text wirelessly from my computer keyboard (Windows 10) to my phone. (This solution seems to be outdated in the Agent era.)\n\nPlanning Tool: ChatGPT (20251206)\n\nSolution: scrcpy + ADB + Python. Run a Python script on the computer to send text to an Android phone via Wi-Fi or a mobile hotspot.\n\nInstallation Process:\n1. Enable USB debugging on the Android phone.\n2. Connect the phone to the computer’s USB port with a cable and authorize the computer for debugging (`adb devices`).\n3. Enable wireless ADB (`adb tcpip 5555`).\n4. Obtain the phone’s IP address (assuming the IP is 192.168.1.100)\n5. On the computer, run ‘adb connect 192.168.1.100:5555’. Once “connected” appears on the phone, unplug the USB cable. (Since wireless debugging is enabled, leaving the USB cable connected will occupy the debugging port.)\n6. On the computer, run ‘scrcpy’\n\nFor subsequent use, you can simply run (‘adb connect phone_IP:5555’ | ‘scrcpy’).\n\nTest video:\n![输入测试](assets/videos/vid-9138e20f50eb45f4.mp4 \"60%\")"
+      }
     }
   ],
   "logs": [
@@ -204,8 +225,8 @@
         "en": "Minecraft Mystery Server I"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "运行一年后搬家，目前已是二代服务器",
+        "en": "We moved to a new location after a year of operation, and we are now using second-generation servers."
       }
     },
     {
@@ -215,19 +236,19 @@
         "en": "Trying Out WorkBuddy"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "",
+        "en": ""
       }
     },
     {
       "date": "2025-12-06",
       "title": {
-        "zh": "ChatGPT实现电脑键盘操作手机",
-        "en": "ChatGPT Enables Controlling a Cell Phone Using a Computer Keyboard"
+        "zh": "实现电脑无线连接控制手机输入",
+        "en": "To set up a wireless connection between a computer and a smartphone for input control."
       },
       "body": {
-        "zh": "scrcpy",
-        "en": "scrcpy"
+        "zh": "详见作品。",
+        "en": "see the WORKS for details."
       }
     },
     {
@@ -237,61 +258,61 @@
         "en": "DeepSeek Web Version Guide to Flashlight Repair"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "详见作品",
+        "en": "See the work for details"
       }
     },
     {
       "date": "2026-10-19",
       "title": {
-        "zh": "DeepSeek Harness双语字幕APK制作",
-        "en": "Creating Bilingual Subtitle APKs with DeepSeek Harness"
+        "zh": "双语字幕APK制作",
+        "en": "Creating an APK with Bilingual Subtitles"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "DeepSeek Harness\n第一个自定义软件，参照LingoVTT开发，不做技术讨论.",
+        "en": "DeepSeek Harness\nThis is my first custom software project, developed based on LingoVTT; I won't go into technical details here."
       }
     },
     {
       "date": "2026-10-21",
       "title": {
-        "zh": "DeepSeek Harness修复路由器配置问题",
-        "en": "DeepSeek Harness Fixes Router Configuration Issues"
+        "zh": "路由器配置问题修复",
+        "en": "Fixing Router Configuration Issues"
       },
       "body": {
-        "zh": "背景：家庭电脑通过以太网连接，进行LOL游戏时Ping跳动严重，Steam下载速度限制在2MB/s左右，测速 206Mbps。\n\nDS解决思路：本机网卡 → 网关 → DNS → 路由 → 对端 → CDN，并进行对照验证，每次改动前后跑同一套指标。通过局域网，DS很快找到了问题：修改路由器DNS为静态、游戏时关闭IPv6、PC网卡设置（减少微抖动），下图是效果对照。\n![效果对照](assets/media/img-my3xelwn-44dv.png \"60%\")\n\n未解决的：CGNAT是根因遗留，只有公网IPv4才能根治游戏NAT类型和高峰期UDP会话问题。",
-        "en": "Background: The home computer is connected via Ethernet. When playing League of Legends, there is significant ping fluctuation, and Steam download speeds are capped at around 2 MB/s, while the measured internet speed is 206 Mbps.\n\nDS Troubleshooting Approach: Local PC network card → Gateway → DNS → Router → Remote End → CDN. We verified the results by running the same set of metrics before and after each change. Through the local area network, DS quickly identified the issues: setting the router’s DNS to static, disabling IPv6 during gameplay, and adjusting the PC’s network card settings (to reduce micro-jitter). The image below shows a comparison of the results.\n![效果对照](assets/media/img-my3xgwhp-0jri.png \"60%\")\n\nUnresolved: CGNAT is the root cause; only a public IPv4 address can completely resolve issues related to game NAT types and UDP sessions during peak hours."
+        "zh": "DeepSeek Harness\n\n背景：家庭电脑通过以太网连接，进行LOL游戏时Ping跳动严重，Steam下载速度限制在2MB/s左右，测速 206Mbps。\n\nDS解决思路：本机网卡 → 网关 → DNS → 路由 → 对端 → CDN，并进行对照验证，每次改动前后跑同一套指标。通过局域网，DS很快找到了问题：修改路由器DNS为静态、游戏时关闭IPv6、PC网卡设置（减少微抖动），下图是效果对照。\n![效果对照](assets/media/img-my3xelwn-44dv.png \"60%\")\n\n未解决的：CGNAT是根因遗留，只有公网IPv4才能根治游戏NAT类型和高峰期UDP会话问题。",
+        "en": "DeepSeek Harness\n\nBackground: The home computer is connected via Ethernet. When playing League of Legends, there is significant ping fluctuation, and Steam download speeds are capped at around 2 MB/s, while the measured internet speed is 206 Mbps.\n\nDS Troubleshooting Approach: Local PC network card → Gateway → DNS → Router → Remote End → CDN. We verified the results by running the same set of metrics before and after each change. Through the local area network, DS quickly identified the issues: setting the router’s DNS to static, disabling IPv6 during gameplay, and adjusting the PC’s network card settings (to reduce micro-jitter). The image below shows a comparison of the results.\n![效果对照](assets/media/img-my3xgwhp-0jri.png \"60%\")\n\nUnresolved: CGNAT is the root cause; only a public IPv4 address can completely resolve issues related to game NAT types and UDP sessions during peak hours."
       },
       "detail": true
     },
     {
       "date": "2026-11-01",
       "title": {
-        "zh": "DeepSeek Harness EZ2AC谱面转换BMS",
-        "en": "DeepSeek Harness EZ2AC Spectrum-to-BMS Conversion"
+        "zh": "街机游戏EZ2AC谱面转换BMS",
+        "en": "Arcade Game EZ2AC Chart Conversion to BMS"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "DeepSeek Harness\n不作技术讨论",
+        "en": "DeepSeek Harness\nNo technical discussion"
       }
     },
     {
       "date": "2026-11-04",
       "title": {
-        "zh": "DeepSeek Panasonic SX1 笔记本正版系统及驱动安装",
-        "en": "Installing the Genuine Operating System and Drivers on the DeepSeek Panasonic SX1 Laptop"
+        "zh": "Panasonic SX1 笔记本正版系统及驱动安装",
+        "en": "Installing the Genuine Operating System and Drivers on the Panasonic SX1 Laptop"
       },
       "body": {
-        "zh": "背景：一台来自二手市场的松下CF-SX1GDHYS原装笔记本，带光驱，买家安装的非官方中文版，机身背面有系统密钥。\n\n安装正版系统和驱动思路：\n1. 先查官方来源：从松下官网抓型号/版本/直链\n2. 一切下载都用哈希/字节数校验\n3. 依赖和顺序：驱动组件应从底层驱动开始安装\n\n目前所有功能除Fn功能完好。\n\n遇到的bug：Fn键驱动时好时坏，可能是硬件老化/EC 故障或某个依赖组件未完成首次初始化。Fn键功能可以在Dashboard for Panasonic PC直接使用。\n![Panasonic CF-SX1](assets/media/img-my3x09wo-7ip1.webp \"60%\")\n",
-        "en": "Background: A genuine Panasonic CF-SX1GDHYS laptop purchased from the secondhand market, equipped with an optical drive. The buyer had installed an unofficial Chinese version of the operating system, and the system key is printed on the back of the laptop.\n\nApproach to Installing Genuine Software and Drivers:\n1. First, check official sources: Retrieve the model number, version, and direct download link from the Panasonic official website.\n2. Verify all downloads using hash values or byte counts.\n3. Dependencies and order: Driver components should be installed starting with the low-level drivers.\n\nCurrently, all functions are working properly except for the Fn function.\n\nBugs encountered: The Fn key driver is intermittent; this may be due to hardware aging, an EC fault, or a dependency component failing to complete its initialization. The Fn key functions work directly in Dashboard for Panasonic PC.\n![Panasonic CF-SX1](assets/media/img-my3x0ex8-pa51.webp \"60%\")\n"
+        "zh": "by DeepSeek Harness + deepseekflashv4.1\n\n背景：一台来自二手市场的松下CF-SX1GDHYS原装笔记本，带光驱，买家安装的非官方中文版，机身背面有系统密钥。\n\n安装正版系统和驱动思路：\n1. 先查官方来源：从松下官网抓型号/版本/直链\n2. 一切下载都用哈希/字节数校验\n3. 依赖和顺序：驱动组件应从底层驱动开始安装\n\n目前所有功能除Fn功能完好。\n\n遇到的bug：Fn键驱动时好时坏，可能是硬件老化/EC 故障或某个依赖组件未完成首次初始化。Fn键功能可以在Dashboard for Panasonic PC直接使用。\n![Panasonic CF-SX1](assets/media/img-my3x09wo-7ip1.webp \"60%\")\n",
+        "en": "By DeepSeek Harness + deepseekflashv4.1\n\nBackground: A genuine Panasonic CF-SX1GDHYS laptop purchased from the secondhand market, equipped with an optical drive. The buyer had installed an unofficial Chinese version of the operating system, and the system key is printed on the back of the laptop.\n\nApproach to Installing Genuine Software and Drivers:\n1. First, check official sources: Retrieve the model number, version, and direct download link from the Panasonic official website.\n2. Verify all downloads using hash values or byte counts.\n3. Dependencies and order: Driver components should be installed starting with the low-level drivers.\n\nCurrently, all functions are working properly except for the Fn function.\n\nBugs encountered: The Fn key driver is intermittent; this may be due to hardware aging, an EC fault, or a dependency component failing to complete its initialization. The Fn key functions work directly in Dashboard for Panasonic PC.\n![Panasonic CF-SX1](assets/media/img-my3x0ex8-pa51.webp \"60%\")\n"
       },
       "detail": true
     },
     {
       "date": "2026-11-06",
       "title": {
-        "zh": "DeepSeek Harness反向搜图（未解决）",
-        "en": "DeepSeek Harness Reverse Image Search (Unresolved)"
+        "zh": "反向搜图（未解决）",
+        "en": "Reverse Image Search (Unresolved)"
       },
       "body": {
         "zh": "wip",
@@ -301,8 +322,8 @@
     {
       "date": "2026-11-26",
       "title": {
-        "zh": "DeepSeek Harness 反向搜索歌曲（未完成）",
-        "en": "DeepSeek Harness: Reverse Song Search (Unfinished)"
+        "zh": "反向搜索歌曲（未解决）",
+        "en": "Reverse Song Search (Unresolved)"
       },
       "body": {
         "zh": "wip",
@@ -312,12 +333,12 @@
     {
       "date": "2026-11-30",
       "title": {
-        "zh": "DeepSeek Harness vita3k模拟器运行psv游戏并破解",
-        "en": "DeepSeek Harness Runs PSV Games on the vita3k Emulator and Cracks Them"
+        "zh": "vita3k模拟器运行psv游戏并破解",
+        "en": "Running and Cracking PSV Games on the Vita3k Emulator"
       },
       "body": {
-        "zh": "",
-        "en": ""
+        "zh": "DeepSeek Harness\n不做技术讨论",
+        "en": "DeepSeek Harness\nNo technical discussions"
       }
     },
     {
@@ -339,41 +360,42 @@
         "en": "DeepSeek Harness, CodeX+ChatGPT 6.2, and Astra Integrated into a Graphical Interface for 3D Modeling"
       },
       "body": {
-        "zh": "初试CodeX + ChatGPT（中转站）",
-        "en": "First Try with CodeX + ChatGPT (Relay Station)"
+        "zh": "初试Codex + ChatGPT（中转站）",
+        "en": "First Try with Codex + ChatGPT (Relay Station)"
       }
     },
     {
       "date": "2026-12-09",
       "title": {
-        "zh": "CodeX+GLM5.3flash 文件破解",
-        "en": "Cracking the CodeX+GLM 5.3 Flash File"
+        "zh": "Codex+GLM5.3flash 破解文件",
+        "en": "Codex+GLM 5.3 Flash Crack File"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "不做技术讨论",
+        "en": "No technical discussions"
       }
     },
     {
       "date": "2026-12-10",
       "title": {
-        "zh": "DeepSeek Harness修复笔记本电脑中文显示bug",
-        "en": "DeepSeek Harness Fixes Chinese Display Bug on Laptops"
+        "zh": "笔记本电脑中文显示bug",
+        "en": "Laptop Chinese Display Bug"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
-      }
+        "zh": "我的笔记本电脑是windows10 家庭英文版，现在安装了中文系统语言环境，在记事本中录入中文，会有字体大小不均的情况（软、顿、红、车）。如图：\n![文字大小不均](assets/media/img-mycnaz2n-uelu.png \"60%\")\n\ndpsk查了一下系统环境，给出修复方法：控制面板 → 区域 → 管理 → 更改系统区域设置 → 选「中文(简体，中国)」→ 确定 → 重启。\n![更改系统区域设置](assets/media/img-mycnb2ye-sb0l.webp \"60%\")\n![已修复](assets/media/img-mycnc715-h9cw.png \"60%\")\n\n问题产生原因：字体回退链出问题，非中文字体缺失。",
+        "en": "My laptop runs Windows 10 Home (English version), and I’ve now set the system language to Chinese. When I type in Chinese in Notepad, the font sizes appear inconsistent (soft, bold, red, and car). See the image below:\n![文字大小不均](assets/media/img-mycndlsa-8u44.png \"60%\")\n\ndpsk checked the system environment and provided the following solution: Control Panel → Region → Manage → Change system locale → Select “Chinese (Simplified, China)” → OK → Restart.\n![更改系统区域设置](assets/media/img-mycne335-hbbt.webp \"60%\")\n![已修复](assets/media/img-mycne4j0-0jjm.png \"60%\")\n\nCause of the problem: An issue with the font fallback chain; non-Chinese fonts are missing."
+      },
+      "detail": true
     },
     {
       "date": "2026-11-05",
       "title": {
-        "zh": "DeepSeek Harness解决键盘/鼠标驱动冲突问题",
-        "en": "DeepSeek Harness Resolves Keyboard/Mouse Driver Conflicts"
+        "zh": "键盘/鼠标驱动冲突问题（wip）",
+        "en": "Keyboard/Mouse Driver Conflict Issues (WIP)"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "已临时解决，由于硬件/软件混乱，很难排查根源错误。\n可以清楚的是，尽量避免同时使用多个无线设备。",
+        "en": "A temporary solution has been implemented; due to a mix of hardware and software issues, it is difficult to pinpoint the root cause of the problem.\nOne thing is clear: try to avoid using multiple wireless devices at the same time."
       }
     },
     {
@@ -442,8 +464,8 @@
         "en": "CS:GO Bhop Server"
       },
       "body": {
-        "zh": "仅存活半年",
-        "en": "Survived for only half a year"
+        "zh": "仅存活半年，使用shavittimer",
+        "en": "Survived for only half a year, using shavittimer"
       }
     },
     {
@@ -453,8 +475,8 @@
         "en": "CS:GO Surf Server"
       },
       "body": {
-        "zh": "仅存活一年",
-        "en": "Lived for only one year"
+        "zh": "仅存活一年，使用surftimer",
+        "en": "Lived for only one year, using Surftimer"
       }
     },
     {
@@ -475,20 +497,21 @@
         "en": "Bug fixes for Moonlight streaming"
       },
       "body": {
-        "zh": "重装moonlight后修复",
-        "en": "Fixed after reinstalling Moonlight"
+        "zh": "重装moonlight后修复。moonlight协议是NVIDIA GameStream私有协议逆向，所以兼容性差",
+        "en": "The issue was resolved after reinstalling Moonlight. The Moonlight protocol is a reverse-engineered version of NVIDIA GameStream's proprietary protocol, so it has poor compatibility."
       }
     },
     {
       "date": "2026-12-13",
       "title": {
-        "zh": "deepseekv4.1flash 1017开发海拔小工具（APK）",
-        "en": "deepseekv4.1 Flash Altitude Widget (APK)"
+        "zh": "海拔小工具（APK）",
+        "en": "Altitude Widget (APK)"
       },
       "body": {
-        "zh": "",
-        "en": ""
-      }
+        "zh": "安卓端海拔计算工具，由workbuddy + deepseekv4.1flash 1017开发。\n\n起因：因为在山上见远处下雪了，想靠手机定位计算一下海拔。市面上的海拔工具广告太多，因此想让dpsk帮个忙，直接造一个出来。\n![20261213_104031686](assets/media/img-mycmybma-cro5.webp \"60%\")\n\n需求：说出了我手机型号，发现没有气压计。我要求连接即用、占用小，ds推荐纯 GNSS，并推荐零 Gradle 工具链。做出来能用，缺点是比较依赖卫星信号，精度±3m，仅供娱乐。\n\n测试结果（实际下雪位置估计700m左右）：\n![测试](assets/media/img-mycmyvt9-1ddf.webp \"60%\")\n",
+        "en": "An Android elevation calculation tool developed by workbuddy + deepseekv4.1flash 1017.\n\nBackground: While on a mountain, I saw snow in the distance and wanted to calculate the elevation using my phone’s location. Since the elevation apps available on the market are full of ads, I asked dpsk to help me build one from scratch.\n![20261213_104031686](assets/media/img-mycmymz0-d6d8.webp \"60%\")\n\nRequirements: After mentioning my phone model, I discovered it didn’t have a barometer. I requested a plug-and-play solution with a small footprint; ds recommended using pure GNSS and a zero-Gradle toolchain. The resulting app works, but its drawbacks include heavy reliance on satellite signals and an accuracy of ±3m—it’s intended for entertainment purposes only.\n\nTest results (the actual location where it was snowing is estimated to be around 700m):\n![测试](assets/media/img-mycmyyix-epw3.webp \"60%\")\n"
+      },
+      "detail": true
     },
     {
       "date": "2022-06-20",
@@ -497,8 +520,8 @@
         "en": "Keyboard Key Display Mini-Program"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "源程序已丢失...不过现在早有更好的替代方案",
+        "en": "The source code has been lost... but there are now much better alternatives."
       }
     },
     {
@@ -508,8 +531,8 @@
         "en": "Music product1"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "第一个音乐作品，源工程文件已丢失",
+        "en": "The source files for the first musical composition have been lost."
       }
     },
     {
@@ -519,8 +542,8 @@
         "en": "Rhythm Master 4K Custom Charts Released"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "详见作品，旧物",
+        "en": "See the artwork for details; vintage items"
       }
     },
     {
@@ -530,19 +553,20 @@
         "en": "My First Game Video"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
-      }
+        "zh": "旧物\n![20150825](assets/media/img-mycp8sx5-3m06.webp \"60%\")",
+        "en": "Old Stuff\n![20150825](assets/media/img-mycp8vvl-7h5f.webp \"60%\")"
+      },
+      "detail": true
     },
     {
       "date": "2026-12-18",
       "title": {
-        "zh": "GPT6.3Astra解压封装视频文件",
-        "en": "GPT6.3Astra: Unzipping and Packing Video Files"
+        "zh": "解压封装视频文件",
+        "en": "Unzipping and Packing Video Files"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "使用GPT6.3Astra，不做技术讨论。",
+        "en": "Using GPT-6.3 Astra; no technical discussion。"
       }
     },
     {
@@ -560,13 +584,14 @@
     {
       "date": "2026-12-20",
       "title": {
-        "zh": "workbuddy+dpsk 创建本地下载速度计算器",
-        "en": "workbuddy+dpsk: Create a Local Download Speed Calculator"
+        "zh": "本地下载速度计算器",
+        "en": "Local Download Speed Calculator"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
-      }
+        "zh": "使用workbuddy+dpsk创建本地下载速度计算器。\n\n总共需求就几句话：已知文件大小、平均下载速度或浮动下载速度，求下载时间，界面简洁，本地运行，离线可用。\n\n如果没说什么实现方式，workbuddy一般会用html实现。\n\n效果如图：\n![下载速度计算](assets/media/img-mycmgz24-g17o.webp \"60%\")\n",
+        "en": "Use WorkBuddy + DPSK to create a local download speed calculator.\n\nThe requirements can be summarized in just a few sentences: Given the file size and either the average or variable download speed, calculate the download time. The interface should be simple, run locally, and be usable offline.\n\nUnless otherwise specified, WorkBuddy typically implements this using HTML.\n\nThe result is shown in the image below:\n![下载速度计算](assets/media/img-mycmhbj2-i8ae.webp \"60%\")\n"
+      },
+      "detail": true
     },
     {
       "date": "2026-12-21",
@@ -597,8 +622,8 @@
         "en": "Automated Monitoring AI API Hub Website"
       },
       "body": {
-        "zh": "wip",
-        "en": "wip"
+        "zh": "待修改判断/评分规则，持续更新中...",
+        "en": "Judging/scoring rules to be revised; continuously updated..."
       }
     },
     {
@@ -616,12 +641,12 @@
     {
       "date": "2026-09-01",
       "title": {
-        "zh": "deepseek指导使用音频分离工具（逆向音乐工程）",
-        "en": "deepseek Guide to Using Audio Separation Tools (Reverse Music Engineering)"
+        "zh": "音频分离工具（逆向音乐工程）",
+        "en": "Audio Extraction Tool (Reverse Music Engineering)"
       },
       "body": {
-        "zh": "Anaconda Prompt",
-        "en": "Anaconda Prompt"
+        "zh": "deepseek指导，不做技术讨论",
+        "en": "DeepSeek guidance; no technical discussions"
       }
     },
     {
@@ -924,7 +949,7 @@
       }
     }
   ],
-  "updated": "2026-12-31T07:21:35.740Z",
+  "updated": "2027-01-01T07:57:19.893Z",
   "linkCategories": [
     {
       "zh": "博客",
