@@ -121,7 +121,46 @@ a:hover {color:var(--accent);}
 .rail-plates b {display:block;font:10px var(--mono);color:var(--dim);}
 .rail-plates a:not(:has(img)) span {grid-column:1/-1;}
 main {overflow:auto;min-width:0;min-height:0;scrollbar-gutter:stable;scroll-padding-block:12px;}
-main,.rail {overscroll-behavior:contain;scrollbar-color:#7f8973 #303829;scrollbar-width:thin;}
+main,.rail {overscroll-behavior:contain;}
+/* Classic 1998-style scrollbars: a normal-width track with a raised thumb and arrow
+   buttons. The old scrollbar-width:thin rule was the reason Chrome showed only a hairline. */
+main::-webkit-scrollbar,.rail::-webkit-scrollbar {width:18px;height:18px;}
+main::-webkit-scrollbar-track,.rail::-webkit-scrollbar-track {
+  background-color:#c0c0c0;
+  background-image:
+    linear-gradient(45deg,#ffffff 25%,transparent 25%,transparent 75%,#ffffff 75%),
+    linear-gradient(45deg,#ffffff 25%,transparent 25%,transparent 75%,#ffffff 75%);
+  background-position:0 0,2px 2px;background-size:4px 4px;
+  border-left:1px solid #808080;border-right:1px solid #ffffff;
+  box-shadow:inset 1px 0 0 #dfdfdf,inset -1px 0 0 #404040;
+}
+main::-webkit-scrollbar-thumb,.rail::-webkit-scrollbar-thumb {
+  min-height:42px;background-color:#c0c0c0;
+  background-image:
+    linear-gradient(#808080,#808080),linear-gradient(#808080,#808080),linear-gradient(#808080,#808080);
+  background-repeat:no-repeat;background-size:6px 1px,6px 1px,6px 1px;
+  background-position:center calc(50% - 3px),center 50%,center calc(50% + 3px);
+  border:2px solid;border-color:#ffffff #404040 #404040 #ffffff;
+  box-shadow:inset 1px 1px 0 #dfdfdf,inset -1px -1px 0 #808080;
+}
+main::-webkit-scrollbar-thumb:hover,.rail::-webkit-scrollbar-thumb:hover {background-color:#d4d4d4;}
+main::-webkit-scrollbar-thumb:active,.rail::-webkit-scrollbar-thumb:active {background-color:#a8a8a8;}
+main::-webkit-scrollbar-button:single-button,.rail::-webkit-scrollbar-button:single-button {
+  display:block;width:18px;height:18px;box-sizing:border-box;
+  background-color:#c0c0c0;background-repeat:no-repeat;background-position:center;background-size:14px 14px;
+  border:2px solid;border-color:#ffffff #404040 #404040 #ffffff;
+}
+main::-webkit-scrollbar-button:single-button:vertical:decrement,
+.rail::-webkit-scrollbar-button:single-button:vertical:decrement {
+  background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='18'%20height='18'%20viewBox='0%200%2018%2018'%3E%3Cpath%20d='M4%2012L9%206L14%2012Z'%20fill='%23000'/%3E%3C/svg%3E");
+}
+main::-webkit-scrollbar-button:single-button:vertical:increment,
+.rail::-webkit-scrollbar-button:single-button:vertical:increment {
+  background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='18'%20height='18'%20viewBox='0%200%2018%2018'%3E%3Cpath%20d='M4%206L9%2012L14%206Z'%20fill='%23000'/%3E%3C/svg%3E");
+}
+@supports (-moz-appearance:none) {
+  main,.rail {scrollbar-width:auto;scrollbar-color:#c0c0c0 #c0c0c0;}
+}
 main:focus-visible {outline-offset:-2px;}
 .content {width:min(100%,1320px);padding:22px 30px 38px;}
 article {max-width:88ch;}
